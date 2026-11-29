@@ -1,23 +1,17 @@
 {
   "root": "oakkao",
-  "target": "0vm",
-  "hops": 3,
+  "target": "Kuuuuuuuu",
+  "hops": 2,
   "nodes": [
-    "0vm",
-    "annibuliful",
+    "Kuuuuuuuu",
     "Nacnano",
     "oakkao"
   ],
   "edges": [
     {
-      "from": "0vm",
-      "to": "annibuliful",
-      "weight": 2
-    },
-    {
-      "from": "annibuliful",
+      "from": "Kuuuuuuuu",
       "to": "Nacnano",
-      "weight": 11
+      "weight": 9
     },
     {
       "from": "Nacnano",
