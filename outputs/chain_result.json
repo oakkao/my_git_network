@@ -1,23 +1,23 @@
 {
   "root": "oakkao",
-  "target": "0vm",
+  "target": "namhataipat",
   "hops": 3,
   "nodes": [
-    "0vm",
-    "annibuliful",
+    "namhataipat",
+    "suphon-t",
     "Nacnano",
     "oakkao"
   ],
   "edges": [
     {
-      "from": "0vm",
-      "to": "annibuliful",
-      "weight": 2
+      "from": "namhataipat",
+      "to": "suphon-t",
+      "weight": 11
     },
     {
-      "from": "annibuliful",
+      "from": "suphon-t",
       "to": "Nacnano",
-      "weight": 11
+      "weight": 18
     },
     {
       "from": "Nacnano",
