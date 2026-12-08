@@ -1,23 +1,17 @@
 {
   "root": "oakkao",
-  "target": "namhataipat",
-  "hops": 3,
+  "target": "FaiiFaiipuipui",
+  "hops": 2,
   "nodes": [
-    "namhataipat",
-    "suphon-t",
+    "FaiiFaiipuipui",
     "Nacnano",
     "oakkao"
   ],
   "edges": [
     {
-      "from": "namhataipat",
-      "to": "suphon-t",
-      "weight": 11
-    },
-    {
-      "from": "suphon-t",
+      "from": "FaiiFaiipuipui",
       "to": "Nacnano",
-      "weight": 18
+      "weight": 4
     },
     {
       "from": "Nacnano",
