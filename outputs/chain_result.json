@@ -1,17 +1,17 @@
 {
   "root": "oakkao",
-  "target": "catsudon",
+  "target": "bombnp",
   "hops": 2,
   "nodes": [
-    "catsudon",
+    "bombnp",
     "Nacnano",
     "oakkao"
   ],
   "edges": [
     {
-      "from": "catsudon",
+      "from": "bombnp",
       "to": "Nacnano",
-      "weight": 22
+      "weight": 19
     },
     {
       "from": "Nacnano",
